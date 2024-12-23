@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mytalorzone By Sahiba</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="logo">Mytalorzone</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search For Styles">
+      <i class="fas fa-search search-icon"></i>
+    </div>
+    <div class="user-options">
+     <a href="wishlist.html" class="fas fa-heart"></a>
+      <a href="cart.html"    class="fas fa-shopping-cart"></a>
+      <a href="signin.html"  class="sign-in">Sign In</a>
+    </div>
+  </header>
+
+  <!-- Navigation Menu -->
+  <nav class="nav">
+    <ul>
+      <li>
+        Woman <i class="fas fa-chevron-down"></i>
+        <div class="dropdown">
+          <div class="dropdown-column">
+            <h4>New In</h4>
+            <a href="collections.html">Tops</a>
+            <a href="collections.html">Dresses</a>
+            <a href="collections.html">Accessories</a>
+          </div>
+          <div class="dropdown-column">
+            <h4>Occasion</h4>
+            <a href="collections.html">Casual</a>
+            <a href="collections.html">Formal</a>
+            <a href="collections.html">Partywear</a>
+          </div>
+        </div>
+      </li>
+      <li>
+        Ethnic <i class="fas fa-chevron-down"></i>
+        <div class="dropdown">
+          <div class="dropdown-column">
+            <h4>Collections</h4>
+            <a href="collections.html">Kurta Sets</a>
+            <a href="collections.html">Sarees</a>
+            <a href="collections.html">Dupattas</a>
+          </div>
+        </div>
+      </li>
+      <li>
+        Trendy-Styles <i class="fas fa-chevron-down"></i>
+        <div class="dropdown">
+          <div class="dropdown-column">
+            <h4>New Trends</h4>
+            <a href="collections.html">Denim</a>
+            <a href="collections.html">Athleisure</a>
+            <a href="collections.html">Prints</a>
+          </div>
+        </div>
+      </li>
+      <li>
+        Western <i class="fas fa-chevron-down"></i>
+        <div class="dropdown">
+          <div class="dropdown-column">
+            <h4>Categories</h4>
+            <a href="collections.html">Jackets</a>
+            <a href="collections.html">Skirts</a>
+            <a href="collections.html">Jeans</a>
+          </div>
+        </div>
+      </li>
+      <li>
+        Home <i class="fas fa-chevron-down"></i>
+        <div class="dropdown">
+          <div class="dropdown-column">
+            <h4>Decor</h4>
+            <a href="collections.html">Cushions</a>
+            <a href="collections.html">Rugs</a>
+            <a href="collections.html">Candles</a>
+          </div>
+          <div class="dropdown-column">
+            <h4>Essentials</h4>
+            <a href="collections.html">Bedsheets</a>
+            <a href="collections.html">Towels</a>
+            <a href="collections.html">Kitchenware</a>
+          </div>
+        </div>
+      </li>
+      <li>New-Arrivals</li>
+      <li>Bestsellers</li>
+      <li>View More</li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/VtVmtsg/mod.jpg');">
+        <h1 class="promo-heading">Elegance Redefined</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/1nqcHQ6/tr4.jpg');">
+        <h1 class="promo-heading">Timeless Styles for Every Occasion</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/ZVnN9Tt/c86cdf3e-6097-4904-b7fa-9790fb5775e8.jpg');">
+        <h1 class="promo-heading" style="color: black;">Step Into Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/9b4qXY1/model.jpg');">
+        <h1 class="promo-heading">Your Wardrobe, Upgraded</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/VtVmtsg/mod.jpg');">
+        <h1 class="promo-heading">Celebrate in Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/zfTDH53/mod2.jpg');">
+        <h1 class="promo-heading" style="color: black;">Festive Glam Made Easy</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+            </div>
+
+            <div class="nav-arrows">
+                <div class="arrow" id="prev-arrow">&#8592;</div>
+                <div class="arrow" id="next-arrow">&#8594;</div>
+              </div> 
+        
+              <div class="vertical-label">Women</div>
+        
+              <div class="dots" id="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+                <div class="dot" data-index="3"></div>
+              </div>
+            </div>
+  </section>
+
+
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/wcp1m8C/eth2.jpg');">
+        <h1 class="promo-heading">Elegance Redefined</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/3mt0rj3/eth.jpg');">
+        <h1 class="promo-heading">Timeless Styles for Every Occasion</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/wwqyLTn/eth1.jpg');">
+        <h1 class="promo-heading">Step Into Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/yNB3fLp/eth4.jpg');">
+        <h1 class="promo-heading">Your Wardrobe, Upgraded</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/0M36TCY/eth5.jpg');">
+        <h1 class="promo-heading">Celebrate in Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/hHCDN4S/eth3.jpg');">
+        <h1 class="promo-heading">Festive Glam Made Easy</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+            </div>
+
+            <div class="nav-arrows">
+                <div class="arrow" id="prev-arrow">&#8592;</div>
+                <div class="arrow" id="next-arrow">&#8594;</div>
+              </div>
+        
+              <div class="vertical-label">ethnic</div>
+        
+              <div class="dots" id="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+                <div class="dot" data-index="3"></div>
+              </div>
+            </div>
+  </section>
+
+
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/PNfWth4/tr8.jpg');">
+        <h1 class="promo-heading" >Elegance Redefined</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/0chvf07/tr7.jpg');">
+        <h1 class="promo-heading">Timeless Styles for Every Occasion</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/ZVnN9Tt/c86cdf3e-6097-4904-b7fa-9790fb5775e8.jpg');">
+        <h1 class="promo-heading" style="color: black;">Step Into Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/2sFz5ZK/tr3.jpg');">
+        <h1 class="promo-heading" style="color: black;">Your Wardrobe, Upgraded</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/Gvx1HH9/tr2.jpg');">
+        <h1 class="promo-heading">Celebrate in Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/TKLxZbV/ternd1.jpg');">
+        <h1 class="promo-heading" style="color: black;">Festive Glam Made Easy</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+            </div>
+
+            <div class="nav-arrows">
+                <div class="arrow" id="prev-arrow">&#8592;</div>
+                <div class="arrow" id="next-arrow">&#8594;</div>
+              </div>
+        
+              <div class="vertical-label">trendy-styles</div>
+        
+              <div class="dots" id="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+                <div class="dot" data-index="3"></div>
+              </div>
+            </div>
+  </section>
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/qpn23jh/dress-transformed-1.png');">
+        <h1 class="promo-heading">Elegance Redefined</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/km2sGRH/west1.jpg');">
+        <h1 class="promo-heading">Timeless Styles for Every Occasion</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/c3Fzx7K/west4.jpg');">
+        <h1 class="promo-heading" >Step Into Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/ryym9pT/west-fin.jpg');">
+        <h1 class="promo-heading">Your Wardrobe, Upgraded</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/WBCphDJ/west2.jpg');">
+        <h1 class="promo-heading">Celebrate in Style</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+                </div>
+      <div class="hero-slide" style="background-image: url('https://i.ibb.co/c3Fzx7K/west4.jpg');">
+        <h1 class="promo-heading">Festive Glam Made Easy</h1>
+        <a href="collections.html" class="btn">Shop Now!</a>
+              </div>
+            </div>
+
+            <div class="nav-arrows">
+                <div class="arrow" id="prev-arrow">&#8592;</div>
+                <div class="arrow" id="next-arrow">&#8594;</div>
+              </div>
+        
+              <div class="vertical-label">Western</div>
+        
+              <div class="dots" id="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+                <div class="dot" data-index="3"></div>
+              </div>
+            </div>
+  </section>
+  <div class="feat">
+    <div class="container">
+        <div class="row">
+            <div class="section-head">
+                <h4><span>Why Choose</span> Mytalorzone?</h4>
+                <p>Mytalorzone By Sahiba is a unique clothing brand that specializes in creating diverse styles for girls. We offer everything from traditional outfits to modern, trendy western wear, ensuring there's something for everyone. With years of experience and a deep understanding of the fashion industry, we strive to provide our customers with high-quality, creative, and innovative clothing that fits every occasion.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_one"><i class="fa fa-globe" style="color: black;"></i></span>
+                <h6>Modern Designs</h6>
+                <p>We offer the latest trends in fashion, blending traditional and contemporary styles to create something unique. We understand the evolving needs of our customers, offering clothing that reflects the current fashion scene while retaining the timeless elegance of traditional styles.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_two"><i class="fa fa-anchor" style="color: black;"></i></span>
+                <h6>Creative & Unique</h6>
+                <p>Our designs are inspired by the fusion of cultures, ensuring that every piece stands out. We take pride in offering something different, combining creativity with functionality to produce clothing that is not only stylish but also comfortable.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_three"><i class="fa fa-hourglass-half" style="color: black;"></i></span>
+                <h6>24 x 7 Customer Support</h6>
+                <p>Your satisfaction is our top priority. If you have any queries or issues, our dedicated customer support team is available around the clock to ensure a smooth shopping experience.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_four"><i class="fa fa-database" style="color: black;"></i></span>
+                <h6>Business Growth</h6>
+                <p>At Mytalorzone, we believe in continuous growth and improvement. By embracing both modern design trends and traditional techniques, we ensure our business remains on the cutting edge of fashion while continuing to expand its reach.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_five"><i class="fa fa-upload" style="color: black;"></i></span>
+                <h6>Smart Market Strategy</h6>
+                <p>We understand the importance of adapting to the digital world. Our market strategies are built on innovation, allowing us to stay ahead of industry trends and meet the needs of our diverse customer base.</p>
+            </div>
+            <div class="item">
+                <span class="icon feature_box_col_six"><i class="fa fa-camera" style="color: black;"></i></span>
+                <h6>Affordable & High-Quality</h6>
+                <p>We believe that great fashion should be accessible to everyone. Our collections are designed to offer the best value for your money without compromising on quality. Get the most stylish pieces at an affordable price!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+      
+    
+    
+      <div class="outerdiv">
+        <h1 class="test">Testimonials</h1>
+        <div class="innerdiv">
+            <!-- div1 -->
+            <div class="div1 eachdiv">
+                <div class="userdetails">
+                    <div class="imgbox">
+                        <img src="https://raw.githubusercontent.com/RahulSahOfficial/testimonials_grid_section/5532c958b7d3c9b910a216b198fdd21c73112d84/images/image-daniel.jpg" alt="">
+                    </div>
+                    <div class="detbox">
+                        <p class="name">Daniel Shaikh</p>
+                        <p class="designation">Verified Customer</p>
+                    </div>
+                </div>
+                <div class="review">
+                    <h4 style="color: black;">The custom-made suit I received was a perfect fit, and I couldn't be happier with the quality!</h4>
+                    <p style="color: black;">“I’ve always struggled to find suits that fit well off the rack. I decided to give MyTailorZone a try after seeing their ads online. The ordering process was simple, and I was able to customize every detail. The suit fits like it was made for me! I’ve received so many compliments and will definitely be ordering again.”</p>
+                </div>
+            </div>
+        
+            <!-- div2 -->
+            <div class="div2 eachdiv">
+                <div class="userdetails">
+                    <div class="imgbox">
+                        <img src="https://raw.githubusercontent.com/RahulSahOfficial/testimonials_grid_section/5532c958b7d3c9b910a216b198fdd21c73112d84/images/image-jonathan.jpg" alt="">
+                    </div>
+                    <div class="detbox">
+                        <p class="name">Jitesh chauhan</p>
+                        <p class="designation">Verified Customer</p>
+                    </div>
+                </div>
+                <div class="review">
+                    <h4>The fit is flawless, and the fabric feels luxurious</h4>
+                    <p>“I was a bit hesitant about ordering custom clothing online, but MyTailorZone exceeded my expectations. The fit of the shirts I ordered was perfect, and the fabric quality is outstanding.”</p>
+                </div>
+            </div>
+        
+            <!-- div3 -->
+            <div class="div3 eachdiv">
+                <div class="userdetails">
+                    <div class="imgbox">
+                        <img src="https://raw.githubusercontent.com/RahulSahOfficial/testimonials_grid_section/5532c958b7d3c9b910a216b198fdd21c73112d84/images/image-kira.jpg" alt="">
+                    </div>
+                    <div class="detbox">
+                        <p class="name dark">Kiara</p>
+                        <p class="designation dark">Verified Customer</p>
+                    </div>
+                </div>
+                <div class="review dark">
+                    <h4>MyTailorZone made my wedding day even more special!</h4>
+                    <p>“I couldn’t find the perfect wedding dress in stores, so I decided to try MyTailorZone for a custom gown. The process was simple, and I was able to choose every aspect of the design. The dress was exactly what I envisioned, and it fit perfectly. I felt beautiful on my big day, and I’m so grateful for their amazing service.”</p>
+                </div>
+            </div>
+        
+            <!-- div4 -->
+            <div class="div4 eachdiv">
+                <div class="userdetails">
+                    <div class="imgbox">
+                        <img src="https://raw.githubusercontent.com/RahulSahOfficial/testimonials_grid_section/5532c958b7d3c9b910a216b198fdd21c73112d84/images/image-jeanette.jpg" alt="">
+                    </div>
+                    <div class="detbox">
+                        <p class="name dark">Amira Khan</p>
+                        <p class="designation dark">Verified Customer</p>
+                    </div>
+                </div>
+                <div class="review dark">
+                    <h4>Excellent service, and the fit was exactly what I wanted</h4>
+                    <p>“I was nervous about ordering a tailored dress online, but MyTailorZone made the entire process seamless. ”</p>
+                </div>
+            </div>
+        
+            <!-- div5 -->
+            <div class="div5 eachdiv">
+                <div class="userdetails">
+                    <div class="imgbox">
+                        <img src="https://raw.githubusercontent.com/RahulSahOfficial/testimonials_grid_section/5532c958b7d3c9b910a216b198fdd21c73112d84/images/image-patrick.jpg" alt="">
+                    </div>
+                    <div class="detbox">
+                        <p class="name">Patrick Abrams</p>
+                        <p class="designation">Verified Customer</p>
+                    </div>
+                </div>
+                <div class="review">
+                    <h4>The attention to detail in the designs is unmatched</h4>
+                    <p>“I’ve ordered several custom shirts from MyTailorZone, and the quality is consistent every time. The designs are unique, and the tailoring is exceptional. I’ve recommended this site to all my friends, and they’ve been equally impressed. If you want well-made clothing that fits perfectly, this is the place to go!”</p>
+                </div>
+            </div>
+        </div>
+        
+  </div>
+
+          <footer class="footer">
+            <div class="footer-container">
+              <!-- Download the App Section -->
+              <div class="footer-column">
+                <h3>DOWNLOAD THE APP</h3>
+                <div class="app-links">
+                  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"></a>
+                </div>
+              </div>
+        
+              <!-- Shop Section -->
+              <div class="footer-column">
+                <h3>SHOP</h3>
+                <ul>
+                  <li><a href="#">Woman</a></li>
+                  <li><a href="#">Man</a></li>
+                  <li><a href="#">Kids</a></li>
+                  <li><a href="#">Beauty</a></li>
+                  <li><a href="#">Home</a></li>
+                </ul>
+              </div>
+        
+              <!-- Sites & Stores Section -->
+              <div class="footer-column">
+                <h3>SITES & STORES</h3>
+                <ul>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Contact Us</a></li>
+                  <li><a href="#">Store Locator</a></li>
+                  <li><a href="#">Media Center</a></li>
+                  <li><a href="#">Sitemap</a></li>
+                  <li><a href="#">Membership</a></li>
+                </ul>
+              </div>
+        
+              <!-- Newsletter Section -->
+              <div class="footer-column">
+                <h3>JOIN OUR NEWSLETTER</h3>
+                <p>Get the latest updates from our stores</p>
+                <form action="#">
+                  <input type="email" placeholder="Email ID" required>
+                  <button type="submit">SUBSCRIBE</button>
+                </form>
+              </div>
+            </div>
+            
+            <!-- Footer Bottom Links -->
+            <div class="footer-bottom">
+              <div class="policies">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Return Policy</a>
+              </div>
+              <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </footer>
+
+    <script src="scripts.js"></script>
+</html>
